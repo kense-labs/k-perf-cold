@@ -1,6 +1,6 @@
 # k-perf-cold
 
-K1193 · 冷启动分段测量 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1193 · 冷启动分段测量 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 冷启动分段测量器，基于单调检查点时间戳分解各阶段耗时并识别最慢启动瓶颈阶段。
 
@@ -11,7 +11,7 @@ K1193 · 冷启动分段测量 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_cold;`：
 
 ```sh
-k add kense-labs/k-perf-cold --version "^0.1.0"
+k add kense-labs/k-perf-cold --version "^0.1.1"
 k lock
 k audit
 ```
