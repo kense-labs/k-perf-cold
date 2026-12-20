@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_cold_core;
 
 import std;
 

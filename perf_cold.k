@@ -1,7 +1,7 @@
 namespace perf_cold;
 
 import std;
-import .internal.core;
+import .internal.perf_cold_core;
 
 struct ColdStartReport {
     ok:            bool = false,
@@ -17,7 +17,7 @@ fn cold_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn startup_times(checkpoints: const i64[:]) -> ColdStartReport {
-    if !core::monotonic_nonneg(checkpoints) {
+    if !perf_cold_core::monotonic_nonneg(checkpoints) {
         return ColdStartReport { ok: false, rc: 1, .. };
     }
     var slow_idx: i64 = 0;
