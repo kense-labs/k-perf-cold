@@ -11,12 +11,12 @@ struct ColdStartReport {
     slowest_ms:    i64  = 0,
 }
 
-fn cold_diagnostic(rc: i64) -> const u8[:] {
+inline fn cold_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "cold-start checkpoints must contain >=2 monotonic non-negative timestamps";
 }
 
-fn startup_times(checkpoints: const i64[:]) -> ColdStartReport {
+inline fn startup_times(checkpoints: const i64[:]) -> ColdStartReport {
     if !perf_cold_core::monotonic_nonneg(checkpoints) {
         return ColdStartReport { ok: false, rc: 1, .. };
     }
